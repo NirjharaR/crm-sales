@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "passwordHash": "$2b$10$zPObOh8B6ZxQe/HDn.OGpuXGY6NyZs1Ej7vzE.oYmx9H/Y1HwH7Hy",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Manager User",
+      "email": "manager@example.com",
+      "passwordHash": "$2b$10$zPObOh8B6ZxQe/HDn.OGpuXGY6NyZs1Ej7vzE.oYmx9H/Y1HwH7Hy",
+      "role": "manager"
+    },
+    {
+      "id": "u3",
+      "name": "Sales Rep",
+      "email": "rep@example.com",
+      "passwordHash": "$2b$10$zPObOh8B6ZxQe/HDn.OGpuXGY6NyZs1Ej7vzE.oYmx9H/Y1HwH7Hy",
+      "role": "rep"
+    }
+  ],
+  "leads": [
+    {
+      "id": "c69dffac-b7ae-46ef-952a-a644a5e8305f",
+      "name": "New Test Lead",
+      "email": "newtest@example.com",
+      "phone": "555-123-4567",
+      "status": "New",
+      "ownerId": "u3"
+    },
+    {
+      "id": "3ec77832-b60e-4e31-8502-a0f31d6bfd32",
+      "name": "Rekha Bk",
+      "email": "rekhaxyz@example.com",
+      "phone": "10101010112",
+      "status": "New",
+      "ownerId": "u3"
+    }
+  ],
+  "opportunities": []
+}
